@@ -1,0 +1,761 @@
+2026-05-06 23:07:11,722 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,727 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,740 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,746 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,753 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,759 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,775 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:11,780 - dataProvider.py:[60] - [INFO] - Successfully read 4 data rows from sheet 'NewCarsTest'
+2026-05-06 23:07:15,685 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:07:25,812 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:07:25,813 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:07:26,454 - Test_CarWale.py:[54] - [INFO] - Successfully navigated to new cars page
+2026-05-06 23:07:33,757 - Test_CarWale.py:[65] - [INFO] - Testing car brand: BMW
+2026-05-06 23:07:34,243 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:07:44,325 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:07:44,326 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:07:44,878 - Test_CarWale.py:[43] - [INFO] - Navigating to BMW cars page
+2026-05-06 23:07:45,330 - BasePage.py:[20] - [INFO] - Successfully clicked on element Bmw_XPATH
+2026-05-06 23:07:45,760 - CarBase.py:[18] - [INFO] - Retrieved car title: BMW Cars
+2026-05-06 23:07:45,760 - Test_CarWale.py:[70] - [INFO] - Retrieved car title: BMW Cars
+2026-05-06 23:07:45,761 - Test_CarWale.py:[73] - [INFO] - Title verification passed for BMW
+2026-05-06 23:07:52,211 - Test_CarWale.py:[65] - [INFO] - Testing car brand: MG
+2026-05-06 23:07:52,705 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:08:02,780 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:02,780 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:03,527 - Test_CarWale.py:[43] - [INFO] - Navigating to MG cars page
+2026-05-06 23:08:04,118 - BasePage.py:[20] - [INFO] - Successfully clicked on element MG_XPATH
+2026-05-06 23:08:04,566 - CarBase.py:[18] - [INFO] - Retrieved car title: MG Cars
+2026-05-06 23:08:04,566 - Test_CarWale.py:[70] - [INFO] - Retrieved car title: MG Cars
+2026-05-06 23:08:04,567 - Test_CarWale.py:[73] - [INFO] - Title verification passed for MG
+2026-05-06 23:08:11,938 - Test_CarWale.py:[65] - [INFO] - Testing car brand: Toyota
+2026-05-06 23:08:12,374 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:08:22,458 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:22,458 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:23,282 - Test_CarWale.py:[43] - [INFO] - Navigating to Toyota cars page
+2026-05-06 23:08:25,775 - CarBase.py:[18] - [INFO] - Retrieved car title: Toyota Cars
+2026-05-06 23:08:25,776 - Test_CarWale.py:[70] - [INFO] - Retrieved car title: Toyota Cars
+2026-05-06 23:08:25,776 - Test_CarWale.py:[73] - [INFO] - Title verification passed for Toyota
+2026-05-06 23:08:32,678 - Test_CarWale.py:[65] - [INFO] - Testing car brand: Honda
+2026-05-06 23:08:33,434 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:08:43,522 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:43,522 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:08:44,192 - Test_CarWale.py:[43] - [INFO] - Navigating to Honda cars page
+2026-05-06 23:08:44,707 - BasePage.py:[20] - [INFO] - Successfully clicked on element honda_XPATH
+2026-05-06 23:08:45,142 - CarBase.py:[18] - [INFO] - Retrieved car title: Honda Cars
+2026-05-06 23:08:45,143 - Test_CarWale.py:[70] - [INFO] - Retrieved car title: Honda Cars
+2026-05-06 23:08:45,143 - Test_CarWale.py:[73] - [INFO] - Title verification passed for Honda
+2026-05-06 23:08:51,543 - Test_CarWale.py:[85] - [INFO] - Testing car prices for brand: BMW
+2026-05-06 23:08:51,956 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:09:02,042 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:02,042 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:02,617 - Test_CarWale.py:[43] - [INFO] - Navigating to BMW cars page
+2026-05-06 23:09:03,040 - BasePage.py:[20] - [INFO] - Successfully clicked on element Bmw_XPATH
+2026-05-06 23:09:03,486 - CarBase.py:[18] - [INFO] - Retrieved car title: BMW Cars
+2026-05-06 23:09:03,486 - Test_CarWale.py:[90] - [INFO] - Retrieved car title: BMW Cars
+2026-05-06 23:09:03,615 - CarBase.py:[42] - [INFO] - Retrieved car name: Bavarian Motor Works (Bayerische Motoren Worke in German) or BMW is a German luxury automobile manufacturer that was founded back in 1916. Headquartered in Munich, the brand made its debut in India in 2006. The Indian arm of the company has its headquarters in Gurugram while their factory is located in Chennai.
+
+
+
+
+BMW India has a wide range of products ranging from sedan to SUV’s and even sports-cars. The model line-up includes the 3 Series, 5 Series, 7 Series, X1, X3, X4, X5, X7, 3 Series GT, 6 Series GT. Models from the M and Z range including the M2 Competition, M4 Coupe, M5 Competition, M760 Li and the Z4 are CBU units imported into the country.
+
+
+
+
+Premium small car brand Mini also works under the BMW India division, similar to the Motorrad division. In the near future, BMW plans to launch models including the all-new X6, BMW i8 Roadster and the 8 Series. These models could also be displayed at the 2020 Auto Expo ahead of their launch.
+2026-05-06 23:09:03,649 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW Cars Price List (May 2026) in India
+BMW car price starts at Rs. 45.80 Lakh and goes upto Rs. 2.55 Crore (Avg. ex-showroom). The prices for the top 5 popular BMW Cars are: BMW M440i Price is Rs. 1.09 Crore, BMW 3 Series LWB Price is Rs. 60.55 Lakh, BMW X1 Price is Rs. 50.90 Lakh, BMW X5 Price is Rs. 95.40 Lakh and BMW 2 Series Gran Coupe Price is Rs. 45.80 Lakh.
+MODEL	PRICE
+BMW M440i	Rs. 1.09 Crore
+BMW 3 Series LWB	Rs. 60.55 Lakh
+BMW X1	Rs. 50.90 Lakh
+BMW X5	Rs. 95.40 Lakh
+BMW 2 Series Gran Coupe	Rs. 45.80 Lakh
+BMW M340i	Rs. 72.75 Lakh
+BMW M4	Rs. 1.55 Crore
+BMW M5	Rs. 2.05 Crore
+BMW Z4	Rs. 90.50 Lakh
+BMW X7	Rs. 1.26 Crore
+BMW 7 Series	Rs. 1.83 Crore
+BMW 5 Series	Rs. 75.80 Lakh
+BMW X3	Rs. 72.50 Lakh
+BMW M2	Rs. 1.02 Crore
+BMW iX1 LWB	Rs. 51.40 Lakh
+BMW i7	Rs. 2.05 Crore
+BMW M8	Rs. 2.38 Crore
+BMW iX1	Rs. 66.90 Lakh
+BMW XM	Rs. 2.55 Crore
+BMW i4	Rs. 72.50 Lakh
+BMW X4 M40i	Rs. 91.00 Lakh
+BMW iX	Rs. 1.21 Crore
+BMW i5	Rs. 1.20 Crore
+BMW X6 Facelift	Rs. 1.50 Crore
+BMW iX3	Rs. 65.00 Lakh
+2026-05-06 23:09:03,679 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW Cars Price List (May 2026) in India
+2026-05-06 23:09:03,714 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+BMW M440i	Rs. 1.09 Crore
+BMW 3 Series LWB	Rs. 60.55 Lakh
+BMW X1	Rs. 50.90 Lakh
+BMW X5	Rs. 95.40 Lakh
+BMW 2 Series Gran Coupe	Rs. 45.80 Lakh
+BMW M340i	Rs. 72.75 Lakh
+BMW M4	Rs. 1.55 Crore
+BMW M5	Rs. 2.05 Crore
+BMW Z4	Rs. 90.50 Lakh
+BMW X7	Rs. 1.26 Crore
+BMW 7 Series	Rs. 1.83 Crore
+BMW 5 Series	Rs. 75.80 Lakh
+BMW X3	Rs. 72.50 Lakh
+BMW M2	Rs. 1.02 Crore
+BMW iX1 LWB	Rs. 51.40 Lakh
+BMW i7	Rs. 2.05 Crore
+BMW M8	Rs. 2.38 Crore
+BMW iX1	Rs. 66.90 Lakh
+BMW XM	Rs. 2.55 Crore
+BMW i4	Rs. 72.50 Lakh
+BMW X4 M40i	Rs. 91.00 Lakh
+BMW iX	Rs. 1.21 Crore
+BMW i5	Rs. 1.20 Crore
+BMW X6 Facelift	Rs. 1.50 Crore
+BMW iX3	Rs. 65.00 Lakh
+2026-05-06 23:09:03,741 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW Car Models
+2026-05-06 23:09:03,777 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW M440i
+2026-05-06 23:09:03,810 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW 3 Series LWB
+2026-05-06 23:09:03,847 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW X1
+2026-05-06 23:09:03,888 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW X5
+2026-05-06 23:09:03,916 - CarBase.py:[42] - [INFO] - Retrieved car name: BMW 2 Series Gran Coupe
+2026-05-06 23:09:08,993 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:09:08,993 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:09:08,994 - Test_CarWale.py:[97] - [INFO] - Successfully retrieved 10 cars with prices for BMW
+2026-05-06 23:09:16,028 - Test_CarWale.py:[85] - [INFO] - Testing car prices for brand: MG
+2026-05-06 23:09:16,559 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:09:26,650 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:26,650 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:27,173 - Test_CarWale.py:[43] - [INFO] - Navigating to MG cars page
+2026-05-06 23:09:27,849 - BasePage.py:[20] - [INFO] - Successfully clicked on element MG_XPATH
+2026-05-06 23:09:28,315 - CarBase.py:[18] - [INFO] - Retrieved car title: MG Cars
+2026-05-06 23:09:28,316 - Test_CarWale.py:[90] - [INFO] - Retrieved car title: MG Cars
+2026-05-06 23:09:28,430 - CarBase.py:[42] - [INFO] - Retrieved car name: MG car price starts at Rs 10.99 Lakh for the cheapest model which is Astor and the price of most expensive model, which is Gloster starts at Rs 35.17 Lakh. MG offers 5 car models in India, including 5 cars in SUV category. MG has one upcoming car in India, a compact electric vehicle.
+
+MG, also known as Morris Garages, is a British automotive brand founded in 1920. The company was bought by China based SAIC Motor Corporation in 2008. MG Motors made its debut in India with the inauguration of its first facility in India located in Halol, Gujarat. The corporate office of the brand in India is located in Gurugram, Haryana. 
+
+The first product for MG in India is the Hector. The company launched the Hector as a mid-size SUV. The Hector is based on SAIC Motor’s Baojun 530. The Hector was launched in India with prices starting at Rs 12.18 lakh for the base trim and Rs 16.88 lakh for the top-end trim (all prices, ex-showroom). The model is available with 3 engine options including a 1.5-litre petrol motor, 1.5-litre petrol-hybrid motor, and a 2.0-litre diesel motor.
+
+MG promoted the Hector by promoting British actor Benedict Cumberbatch as the brand ambassador. The company is now preparing to launch its second product in India, the eZS. The MG eZS is an all-electric vehicle. The model will be produced at the company’s plant in Gujarat. This facility can currently produce 80,000-1 lakh units a year. If expanded, the production can be increased to 2 lakh units a year.
+2026-05-06 23:09:28,453 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Cars Price List (May 2026) in India
+MG car price starts at Rs. 6.31 Lakh and goes upto Rs. 38.33 Lakh (Avg. ex-showroom). The prices for the top 2 popular MG Cars are: MG Windsor EV Price is Rs. 12.04 Lakh and MG Hector Price is Rs. 11.99 Lakh.
+MODEL	PRICE
+MG Windsor EV	Rs. 12.04 Lakh
+MG Hector	Rs. 11.99 Lakh
+MG Comet EV	Rs. 6.31 Lakh
+MG Astor	Rs. 9.79 Lakh
+MG Hector Plus	Rs. 17.49 Lakh
+MG Gloster	Rs. 38.33 Lakh
+MG ZS EV	Rs. 15.49 Lakh
+MG Majestor	Rs. 40.00 Lakh
+MG Astor Facelift	Rs. 11.00 Lakh
+2026-05-06 23:09:28,476 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Cars Price List (May 2026) in India
+2026-05-06 23:09:28,502 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+MG Windsor EV	Rs. 12.04 Lakh
+MG Hector	Rs. 11.99 Lakh
+MG Comet EV	Rs. 6.31 Lakh
+MG Astor	Rs. 9.79 Lakh
+MG Hector Plus	Rs. 17.49 Lakh
+MG Gloster	Rs. 38.33 Lakh
+MG ZS EV	Rs. 15.49 Lakh
+MG Majestor	Rs. 40.00 Lakh
+MG Astor Facelift	Rs. 11.00 Lakh
+2026-05-06 23:09:28,537 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Select Cars Price List (May 2026) in India
+MG MG Select car price starts at Rs. 75.90 Lakh and goes upto Rs. 77.50 Lakh (Avg. ex-showroom). The prices for the top 2 popular MG Select Cars are: MG M9 Price is Rs. 75.90 Lakh and MG Cyberster Price is Rs. 77.50 Lakh.
+MODEL	PRICE
+MG M9	Rs. 75.90 Lakh
+MG Cyberster	Rs. 77.50 Lakh
+MG IM6	Rs. 60.00 Lakh
+2026-05-06 23:09:28,568 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Select Cars Price List (May 2026) in India
+2026-05-06 23:09:28,602 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+MG M9	Rs. 75.90 Lakh
+MG Cyberster	Rs. 77.50 Lakh
+MG IM6	Rs. 60.00 Lakh
+2026-05-06 23:09:28,624 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Car Models
+2026-05-06 23:09:28,651 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Windsor EV
+2026-05-06 23:09:28,676 - CarBase.py:[42] - [INFO] - Retrieved car name: MG Hector
+2026-05-06 23:09:33,740 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:09:33,740 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:09:33,741 - Test_CarWale.py:[97] - [INFO] - Successfully retrieved 10 cars with prices for MG
+2026-05-06 23:09:39,928 - Test_CarWale.py:[85] - [INFO] - Testing car prices for brand: Toyota
+2026-05-06 23:09:40,357 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:09:50,444 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:50,444 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:09:51,002 - Test_CarWale.py:[43] - [INFO] - Navigating to Toyota cars page
+2026-05-06 23:09:53,135 - CarBase.py:[18] - [INFO] - Retrieved car title: Toyota Cars
+2026-05-06 23:09:53,135 - Test_CarWale.py:[90] - [INFO] - Retrieved car title: Toyota Cars
+2026-05-06 23:09:53,358 - CarBase.py:[42] - [INFO] - Retrieved car name: Offering unmatched reliability, Toyota is now a synonym for cars that can effortlessly go thousands of kilometres without trouble. Toyota India’s two high-demand offerings – Innova and Fortuner enjoy a cult following in India. Internationally, Toyota is renowned for its hybrid powertrains which have been given a run in India as well. What started with Prius, continues with the Camry with the reputable hybrid powertrain. That’s not all; Toyota does cater to the affluent in India with their flagship products like the Land Cruiser and Vellfire. In fact, the Land Cruiser offers the most affordable service in the premium SUV segment. On the other hand, having proven its mettle across the globe, the trusty Hilux is also on sale in India.
+
+
+
+
+Toyota is also at the forefront of motorsport across various genres. They have been dominating the endurance races as well as Dakar off-roading for many years now. Results of which are undoubtedly seen on their road cars. In 2019, Toyota and Suzuki entered into an agreement for models and technology sharing. The two Japanese giant’s joint collaboration is also seen in India with Toyota and Maruti Suzuki rebadged models.
+2026-05-06 23:09:53,391 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+Toyota car price starts at Rs. 6.46 Lakh and goes upto Rs. 2.18 Crore (Avg. ex-showroom). The prices for the top 5 popular Toyota Cars are: Toyota Urban Cruiser Hyryder Price is Rs. 10.99 Lakh, Toyota Innova Hycross Price is Rs. 19.53 Lakh, Toyota Fortuner Price is Rs. 34.76 Lakh, Toyota Urban Cruiser Taisor Price is Rs. 7.25 Lakh and Toyota Rumion Price is Rs. 9.56 Lakh.
+MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:09:53,427 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+2026-05-06 23:09:53,469 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:09:53,500 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Car Models
+2026-05-06 23:09:53,530 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Hyryder
+2026-05-06 23:09:53,567 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Innova Hycross
+2026-05-06 23:09:53,599 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Fortuner
+2026-05-06 23:09:53,628 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Taisor
+2026-05-06 23:09:53,662 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Rumion
+2026-05-06 23:09:58,762 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <script data-react-helmet="true" type="application/ld+json">{"@context":"https://schema.org/","@graph":{"@typ…</script>
+
+2026-05-06 23:09:58,763 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:09:58,763 - Test_CarWale.py:[97] - [INFO] - Successfully retrieved 10 cars with prices for Toyota
+2026-05-06 23:10:06,430 - Test_CarWale.py:[85] - [INFO] - Testing car prices for brand: Honda
+2026-05-06 23:10:06,969 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:10:17,056 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:10:17,056 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:10:17,596 - Test_CarWale.py:[43] - [INFO] - Navigating to Honda cars page
+2026-05-06 23:10:18,081 - BasePage.py:[20] - [INFO] - Successfully clicked on element honda_XPATH
+2026-05-06 23:10:18,459 - CarBase.py:[18] - [INFO] - Retrieved car title: Honda Cars
+2026-05-06 23:10:18,460 - Test_CarWale.py:[90] - [INFO] - Retrieved car title: Honda Cars
+2026-05-06 23:10:18,568 - CarBase.py:[42] - [INFO] - Retrieved car name: Start of operations in India:
+
+Honda, a Japanese automobile manufacturer, entered the Indian market in 1996. They set up a manufacturing facility in Greater Noida, Uttar Pradesh and introduced a range of models for different segments. The Honda City sedan was their inaugural model and has been available in India for over two decades now. 
+
+
+
+
+Market Share:
+
+Honda cars has a market share of 2.5 per cent in India, with a particularly strong presence in the mid-size sedan and compact SUV segments. The brand has a loyal customer base, thanks to its reputation for quality and performance. It sells sedans and SUVs. 
+
+
+
+
+Key Aspects: 
+
+Honda car's USP in India lies in its focus on engineering excellence, reliability, and fuel efficiency. The brand is known for producing cars that offer a smooth and comfortable driving experience, making them suitable for both urban and long-distance travel. 
+
+
+
+
+Competitors: 
+
+The Indian automotive market is highly competitive, and Honda competes by emphasizing its product quality and performance. Major competitors include Maruti Suzuki, Hyundai, Toyota, Tata Motors, Kia, and Mahindra.
+2026-05-06 23:10:18,591 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda Cars Price List (May 2026) in India
+Honda car price starts at Rs 7 Lakh for the cheapest model which is Amaze 2nd Gen and the price of most expensive model, which is City Hybrid eHEV starts at Rs 20 Lakh. The prices for the top 5 popular Honda Cars are: Honda ZR-V Price is Rs. 40.00 Lakh, Honda Amaze Price is Rs. 7.55 Lakh, Honda Elevate Price is Rs. 11.64 Lakh, Honda City Price is Rs. 12.04 Lakh and Honda City Hybrid eHEV Price is Rs. 20.00 Lakh.
+MODEL	PRICE
+Honda ZR-V	Rs. 40.00 Lakh
+Honda Amaze	Rs. 7.55 Lakh
+Honda Elevate	Rs. 11.64 Lakh
+Honda City	Rs. 12.04 Lakh
+Honda City Hybrid eHEV	Rs. 20.00 Lakh
+Honda Amaze 2nd Gen	Rs. 7.00 Lakh
+Honda City Facelift	Rs. 12.50 Lakh
+Honda Super One	Rs. 20.00 Lakh
+Honda 0 Alpha	Rs. 17.00 Lakh
+Honda Prelude	Rs. 50.00 Lakh
+Honda CR-V Hybrid	Rs. 40.00 Lakh
+2026-05-06 23:10:18,618 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda Cars Price List (May 2026) in India
+2026-05-06 23:10:18,641 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+Honda ZR-V	Rs. 40.00 Lakh
+Honda Amaze	Rs. 7.55 Lakh
+Honda Elevate	Rs. 11.64 Lakh
+Honda City	Rs. 12.04 Lakh
+Honda City Hybrid eHEV	Rs. 20.00 Lakh
+Honda Amaze 2nd Gen	Rs. 7.00 Lakh
+Honda City Facelift	Rs. 12.50 Lakh
+Honda Super One	Rs. 20.00 Lakh
+Honda 0 Alpha	Rs. 17.00 Lakh
+Honda Prelude	Rs. 50.00 Lakh
+Honda CR-V Hybrid	Rs. 40.00 Lakh
+2026-05-06 23:10:18,676 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda Car Models
+2026-05-06 23:10:18,714 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda ZR-V
+2026-05-06 23:10:18,752 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda Amaze
+2026-05-06 23:10:18,786 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda Elevate
+2026-05-06 23:10:18,821 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda City
+2026-05-06 23:10:18,861 - CarBase.py:[42] - [INFO] - Retrieved car name: Honda City Hybrid eHEV
+2026-05-06 23:10:23,979 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:10:23,979 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:10:23,980 - Test_CarWale.py:[97] - [INFO] - Successfully retrieved 10 cars with prices for Honda
+2026-05-06 23:10:31,821 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:10:41,941 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:10:41,941 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:10:43,631 - BasePage.py:[20] - [INFO] - Successfully clicked on element Bmw_XPATH
+2026-05-06 23:10:48,746 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:10:48,747 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:10:48,747 - Test_CarWale_Extended.py:[55] - [ERROR] - Data validation failed for BMW: No car data found for BMW
+assert 0 > 0
+ +  where 0 = len([])
+2026-05-06 23:10:55,324 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:11:05,416 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:11:05,417 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:11:07,086 - BasePage.py:[20] - [INFO] - Successfully clicked on element MG_XPATH
+2026-05-06 23:11:12,327 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:11:12,327 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:11:12,327 - Test_CarWale_Extended.py:[55] - [ERROR] - Data validation failed for MG: No car data found for MG
+assert 0 > 0
+ +  where 0 = len([])
+2026-05-06 23:11:19,636 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:11:29,718 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:11:29,718 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:12:23,159 - NewCarsPage.py:[29] - [ERROR] - Fallback Toyota navigation failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.carwale.com/toyota-cars/", waiting until "load"
+
+2026-05-06 23:12:23,159 - Test_CarWale_Extended.py:[55] - [ERROR] - Data validation failed for Toyota: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.carwale.com/toyota-cars/", waiting until "load"
+
+2026-05-06 23:12:54,738 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:13:05,166 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:13:05,167 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:13:20,824 - BasePage.py:[20] - [INFO] - Successfully clicked on element honda_XPATH
+2026-05-06 23:13:26,779 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    12 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:13:26,779 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:13:26,779 - Test_CarWale_Extended.py:[55] - [ERROR] - Data validation failed for Honda: No car data found for Honda
+assert 0 > 0
+ +  where 0 = len([])
+2026-05-06 23:13:36,584 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:13:46,641 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:13:46,641 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:13:47,601 - BasePage.py:[20] - [INFO] - Successfully clicked on element Bmw_XPATH
+2026-05-06 23:13:52,857 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:13:52,857 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:13:52,857 - Test_CarWale_Extended.py:[96] - [INFO] - No duplicate car names found for BMW
+2026-05-06 23:13:59,904 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:14:10,022 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:14:10,023 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:14:12,844 - BasePage.py:[20] - [INFO] - Successfully clicked on element MG_XPATH
+2026-05-06 23:14:18,359 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    11 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:14:18,361 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:14:18,361 - Test_CarWale_Extended.py:[96] - [INFO] - No duplicate car names found for MG
+2026-05-06 23:14:32,856 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:14:43,008 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:14:43,009 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:14:51,017 - CarBase.py:[42] - [INFO] - Retrieved car name: Offering unmatched reliability, Toyota is now a synonym for cars that can effortlessly go thousands of kilometres without trouble. Toyota India’s two high-demand offerings – Innova and Fortuner enjoy a cult following in India. Internationally, Toyota is renowned for its hybrid powertrains which have been given a run in India as well. What started with Prius, continues with the Camry with the reputable hybrid powertrain. That’s not all; Toyota does cater to the affluent in India with their flagship products like the Land Cruiser and Vellfire. In fact, the Land Cruiser offers the most affordable service in the premium SUV segment. On the other hand, having proven its mettle across the globe, the trusty Hilux is also on sale in India.
+
+
+
+
+Toyota is also at the forefront of motorsport across various genres. They have been dominating the endurance races as well as Dakar off-roading for many years now. Results of which are undoubtedly seen on their road cars. In 2019, Toyota and Suzuki entered into an agreement for models and technology sharing. The two Japanese giant’s joint collaboration is also seen in India with Toyota and Maruti Suzuki rebadged models.
+2026-05-06 23:14:51,173 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+Toyota car price starts at Rs. 6.46 Lakh and goes upto Rs. 2.18 Crore (Avg. ex-showroom). The prices for the top 5 popular Toyota Cars are: Toyota Urban Cruiser Hyryder Price is Rs. 10.99 Lakh, Toyota Innova Hycross Price is Rs. 19.53 Lakh, Toyota Fortuner Price is Rs. 34.76 Lakh, Toyota Urban Cruiser Taisor Price is Rs. 7.25 Lakh and Toyota Rumion Price is Rs. 9.56 Lakh.
+MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:14:51,371 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+2026-05-06 23:14:51,512 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:14:51,674 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Car Models
+2026-05-06 23:14:51,821 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Hyryder
+2026-05-06 23:14:51,941 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Innova Hycross
+2026-05-06 23:14:52,091 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Fortuner
+2026-05-06 23:14:52,292 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Taisor
+2026-05-06 23:14:52,455 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Rumion
+2026-05-06 23:14:57,806 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    13 × locator resolved to hidden <script data-react-helmet="true" type="application/ld+json">{"@context":"https://schema.org/","@graph":{"@typ…</script>
+
+2026-05-06 23:14:57,807 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:14:57,810 - Test_CarWale_Extended.py:[96] - [INFO] - No duplicate car names found for Toyota
+2026-05-06 23:15:12,769 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:15:22,906 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:15:22,906 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:15:25,053 - BasePage.py:[20] - [INFO] - Successfully clicked on element honda_XPATH
+2026-05-06 23:15:30,970 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    13 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:15:30,971 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:15:30,971 - Test_CarWale_Extended.py:[96] - [INFO] - No duplicate car names found for Honda
+2026-05-06 23:15:45,218 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:15:55,378 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:15:55,379 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:15:56,497 - Test_CarWale_Extended.py:[117] - [INFO] - Page loaded successfully in 12.17s
+2026-05-06 23:16:09,144 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:16:19,312 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:16:19,313 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:16:19,476 - HomePage.py:[30] - [ERROR] - Fallback navigation also failed: Page.goto: net::ERR_FAILED at https://www.carwale.com/new-cars/
+Call log:
+  - navigating to "https://www.carwale.com/new-cars/", waiting until "load"
+
+2026-05-06 23:16:19,477 - Test_CarWale_EdgeCases.py:[48] - [INFO] - Network failure handling test passed
+2026-05-06 23:16:31,936 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:16:42,095 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:16:42,096 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:16:44,852 - BasePage.py:[20] - [INFO] - Successfully clicked on element Bmw_XPATH
+2026-05-06 23:16:51,126 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    13 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:16:51,126 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:16:51,126 - Test_CarWale_EdgeCases.py:[145] - [INFO] - Boundary conditions test passed for BMW
+2026-05-06 23:17:04,608 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:17:14,800 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:17:14,801 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:17:17,419 - BasePage.py:[20] - [INFO] - Successfully clicked on element MG_XPATH
+2026-05-06 23:17:23,492 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    14 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:17:23,493 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:17:23,493 - Test_CarWale_EdgeCases.py:[145] - [INFO] - Boundary conditions test passed for MG
+2026-05-06 23:17:37,245 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:17:47,471 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:17:47,472 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:17:56,123 - CarBase.py:[42] - [INFO] - Retrieved car name: Offering unmatched reliability, Toyota is now a synonym for cars that can effortlessly go thousands of kilometres without trouble. Toyota India’s two high-demand offerings – Innova and Fortuner enjoy a cult following in India. Internationally, Toyota is renowned for its hybrid powertrains which have been given a run in India as well. What started with Prius, continues with the Camry with the reputable hybrid powertrain. That’s not all; Toyota does cater to the affluent in India with their flagship products like the Land Cruiser and Vellfire. In fact, the Land Cruiser offers the most affordable service in the premium SUV segment. On the other hand, having proven its mettle across the globe, the trusty Hilux is also on sale in India.
+
+
+
+
+Toyota is also at the forefront of motorsport across various genres. They have been dominating the endurance races as well as Dakar off-roading for many years now. Results of which are undoubtedly seen on their road cars. In 2019, Toyota and Suzuki entered into an agreement for models and technology sharing. The two Japanese giant’s joint collaboration is also seen in India with Toyota and Maruti Suzuki rebadged models.
+2026-05-06 23:17:56,274 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+Toyota car price starts at Rs. 6.46 Lakh and goes upto Rs. 2.18 Crore (Avg. ex-showroom). The prices for the top 5 popular Toyota Cars are: Toyota Urban Cruiser Hyryder Price is Rs. 10.99 Lakh, Toyota Innova Hycross Price is Rs. 19.53 Lakh, Toyota Fortuner Price is Rs. 34.76 Lakh, Toyota Urban Cruiser Taisor Price is Rs. 7.25 Lakh and Toyota Rumion Price is Rs. 9.56 Lakh.
+MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:17:56,421 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Cars Price List (May 2026) in India
+2026-05-06 23:17:56,589 - CarBase.py:[42] - [INFO] - Retrieved car name: MODEL	PRICE
+Toyota Urban Cruiser Hyryder	Rs. 10.99 Lakh
+Toyota Innova Hycross	Rs. 19.53 Lakh
+Toyota Fortuner	Rs. 34.76 Lakh
+Toyota Urban Cruiser Taisor	Rs. 7.25 Lakh
+Toyota Rumion	Rs. 9.55 Lakh
+Toyota Glanza	Rs. 6.46 Lakh
+Toyota Hilux	Rs. 28.52 Lakh
+Toyota Innova Crysta	Rs. 19.18 Lakh
+Toyota Camry	Rs. 47.48 Lakh
+Toyota Vellfire	Rs. 1.20 Crore
+Toyota Land Cruiser	Rs. 2.18 Crore
+Toyota Fortuner Legender	Rs. 42.92 Lakh
+Toyota Urban Cruiser Ebella	Rs. 16.00 Lakh
+Toyota Fortuner Facelift	Rs. 34.16 Lakh
+Toyota Glanza Facelift	Rs. 6.46 Lakh
+Toyota Urban Cruiser Taisor Facelift	Rs. 7.25 Lakh
+Toyota Urban Cruiser Hyryder 7 seater	Rs. 21.00 Lakh
+Toyota BZ4X	Rs. 60.00 Lakh
+Toyota New Land Cruiser FJ	Rs. 20.00 Lakh
+2026-05-06 23:17:56,708 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Car Models
+2026-05-06 23:17:56,810 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Hyryder
+2026-05-06 23:17:56,920 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Innova Hycross
+2026-05-06 23:17:57,023 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Fortuner
+2026-05-06 23:17:57,133 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Urban Cruiser Taisor
+2026-05-06 23:17:57,245 - CarBase.py:[42] - [INFO] - Retrieved car name: Toyota Rumion
+2026-05-06 23:18:02,875 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    13 × locator resolved to hidden <script data-react-helmet="true" type="application/ld+json">{"@context":"https://schema.org/","@graph":{"@typ…</script>
+
+2026-05-06 23:18:02,875 - CarBase.py:[77] - [INFO] - Successfully retrieved 10 cars with data
+2026-05-06 23:18:02,877 - Test_CarWale_EdgeCases.py:[148] - [ERROR] - Boundary conditions test failed for Toyota: Car name too long: Offering unmatched reliability, Toyota is now a sy...
+assert 1169 <= 200
+ +  where 1169 = len('Offering unmatched reliability, Toyota is now a synonym for cars that can effortlessly go thousands of kilometres without trouble. Toyota India’s two high-demand offerings – Innova and Fortuner enjoy a cult following in India. Internationally, Toyota is renowned for its hybrid powertrains which have been given a run in India as well. What started with Prius, continues with the Camry with the reputable hybrid powertrain. That’s not all; Toyota does cater to the affluent in India with their flagship products like the Land Cruiser and Vellfire. In fact, the Land Cruiser offers the most affordable service in the premium SUV segment. On the other hand, having proven its mettle across the globe, the trusty Hilux is also on sale in India.\n\n\n\n\nToyota is also at the forefront of motorsport across various genres. They have been dominating the endurance races as well as Dakar off-roading for many years now. Results of which are undoubtedly seen on their road cars. In 2019, Toyota and Suzuki entered into an agreement for models and technology sharing. The two Japanese giant’s joint collaboration is also seen in India with Toyota and Maruti Suzuki rebadged models.')
+2026-05-06 23:18:18,227 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:18:28,372 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:18:28,373 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:18:30,910 - BasePage.py:[20] - [INFO] - Successfully clicked on element honda_XPATH
+2026-05-06 23:18:36,730 - CarBase.py:[75] - [WARNING] - Could not retrieve prices: Locator.wait_for: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("//span[contains(@class, 'price')] | //div[contains(@class, 'price')] | //*[contains(@class, 'price')] | //*[contains(text(), 'â‚¹') or contains(text(), 'Rs') or contains(text(), '$')]").first to be visible
+    13 × locator resolved to hidden <style id="__CSS_MODULES__">.uKc5ca{height:56px}.zUY2LC{max-width:1366px}.uwd…</style>
+
+2026-05-06 23:18:36,731 - CarBase.py:[77] - [INFO] - Successfully retrieved 0 cars with data
+2026-05-06 23:18:36,731 - Test_CarWale_EdgeCases.py:[145] - [INFO] - Boundary conditions test passed for Honda
+2026-05-06 23:18:50,914 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:19:01,051 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:19:01,052 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:19:35,816 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:19:45,986 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:19:45,987 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:19:46,980 - Test_CarWale_EdgeCases.py:[169] - [INFO] - Session timeout test passed
+2026-05-06 23:20:01,958 - BasePage.py:[42] - [INFO] - Successfully moved to element newCar_XPATH
+2026-05-06 23:20:12,085 - BasePage.py:[22] - [ERROR] - Failed to click on element findNewCars_XPATH: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:20:12,085 - HomePage.py:[23] - [WARNING] - Primary navigation failed: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[contains(text(), 'Find New Cars') or contains(text(), 'Find New Car')]") to be visible
+
+2026-05-06 23:20:13,117 - Test_CarWale_EdgeCases.py:[209] - [INFO] - Cross-browser test passed

@@ -1,0 +1,1 @@
+INFO     pages.BasePage:BasePage.py:27 Moving to an Element newCar_XPATH
