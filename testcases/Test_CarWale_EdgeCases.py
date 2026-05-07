@@ -126,7 +126,7 @@ class Test_CarWale_EdgeCases(BaseTest):
     # @allure.severity(allure.severity_level.HIGH)
     @pytest.mark.parametrize("carBrand,carTitle", dataProvider.get_data("NewCarsTest"))
     def test_data_boundary_conditions(self, page, carBrand: str, carTitle: str):
-        """Test boundary conditions for car data"""
+        """Test boundary conditions for car names and prices"""
         with allure.step(f"*****Testing boundary conditions for {carBrand}*****"):
             try:
                 car_base = self._navigate_to_car_brand(page, carBrand)
@@ -216,6 +216,7 @@ class Test_CarWale_EdgeCases(BaseTest):
     # @allure.severity(allure.severity_level.HIGH)
     @pytest.mark.parametrize("carBrand,carTitle", dataProvider.get_data("NewCarsTest"))
     def test_data_integrity_verification(self, page, carBrand: str, carTitle: str):
+        """Test data integrity and corruption handling"""
         """Test data integrity and corruption handling"""
         with allure.step(f"*****Testing data integrity for {carBrand}*****"):
             try:

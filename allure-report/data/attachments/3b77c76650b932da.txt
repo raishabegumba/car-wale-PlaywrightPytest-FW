@@ -1,3 +1,0 @@
-INFO     pages.BasePage:BasePage.py:27 Moving to an Element newCar_XPATH
-INFO     pages.BasePage:BasePage.py:17 Clicking on an Element findNewCars_XPATH
-INFO     pages.BasePage:BasePage.py:17 Clicking on an Element toyota_XPATH
