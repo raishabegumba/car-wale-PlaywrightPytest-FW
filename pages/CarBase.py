@@ -1,5 +1,7 @@
-from utilities import configReader
 import logging
+import time
+from playwright.sync_api import Page
+from utilities import configReader
 from utilities.LogUtil import Logger
 
 log = Logger(__name__, logging.INFO)
@@ -21,63 +23,44 @@ class CarBase:
             log.logger.error(f"Failed to get car title: {str(e)}")
             raise
 
-    def get_car_name_and_prices(self, timeout=5000):
+    def get_car_name_and_prices(self, timeout=3000):
         try:
-            # Wait for page to be fully loaded
+            # Performance monitoring
+            start_time = time.time()
+            log.logger.info("Starting car data retrieval")
+            
+            # Reduced wait times for better performance
             self.page.wait_for_load_state("domcontentloaded")
-            self.page.wait_for_timeout(2000)  # Additional wait for dynamic content
+            self.page.wait_for_timeout(1000)  # Reduced from 2000ms
             
             car_data = []
             
-            # Multiple fallback strategies for car names
-            name_strategies = [
-                # Fallback 1: all h3 elements (most reliable for car names)
-                lambda: self._get_names_from_h3(),
-                # Fallback 2: all h2 elements  
-                lambda: self._get_names_from_h2(),
-                # Primary strategy: configured locators (use last as fallback)
-                lambda: self._get_names_from_config(),
-                # Fallback 3: elements with car-related text (most aggressive filtering)
-                lambda: self._get_names_from_text_patterns()
-            ]
+            # Optimized strategy: Try most reliable methods first
+            names = self._get_optimized_names()
+            if names and len(names) > 0:
+                car_data = [{"name": name, "price": "Price not available"} for name in names[:10]]
+                log.logger.info(f"Successfully retrieved {len(car_data)} car names using optimized strategy")
+            else:
+                # Fallback to original method only if optimized fails
+                names = self._get_names_from_h3()
+                if names:
+                    car_data = [{"name": name, "price": "Price not available"} for name in names[:10]]
+                    log.logger.info(f"Successfully retrieved {len(car_data)} car names using fallback strategy")
             
-            # Multiple fallback strategies for prices
-            price_strategies = [
-                # Primary strategy: configured locators
-                lambda: self._get_prices_from_config(),
-                # Fallback 1: elements with price text
-                lambda: self._get_prices_from_text(),
-                # Fallback 2: elements with currency symbols
-                lambda: self._get_prices_from_currency()
-            ]
-            
-            # Try each strategy until we get data
-            for strategy in name_strategies:
-                try:
-                    names = strategy()
-                    if names and len(names) > 0:
-                        car_data = [{"name": name, "price": "Price not available"} for name in names[:10]]
-                        log.logger.info(f"Successfully retrieved {len(car_data)} car names using strategy")
-                        break
-                except Exception as e:
-                    log.logger.debug(f"Name strategy failed: {str(e)}")
-                    continue
-            
-            # If we have car names, try to get prices
+            # Get prices with optimized method
             if car_data:
-                for strategy in price_strategies:
-                    try:
-                        prices = strategy()
-                        if prices and len(prices) > 0:
-                            for i, price in enumerate(prices[:len(car_data)]):
-                                car_data[i]["price"] = price
-                            log.logger.info(f"Successfully retrieved {len(prices)} prices using strategy")
-                            break
-                    except Exception as e:
-                        log.logger.debug(f"Price strategy failed: {str(e)}")
-                        continue
+                prices = self._get_optimized_prices()
+                if prices and len(prices) > 0:
+                    for i, price in enumerate(prices[:len(car_data)]):
+                        car_data[i]["price"] = price
+                    log.logger.info(f"Successfully retrieved {len(prices)} prices using optimized strategy")
             
             log.logger.info(f"Successfully retrieved {len(car_data)} cars with data")
+            
+            # Performance monitoring
+            end_time = time.time()
+            execution_time = end_time - start_time
+            log.logger.info(f"Car data retrieval completed in {execution_time:.2f} seconds")
             
             for car_info in car_data:
                 print(f"Car: {car_info['name']} - Price: {car_info['price']}")
@@ -151,6 +134,71 @@ class CarBase:
             return True
             
         return False
+
+    def _get_optimized_names(self):
+        """Optimized car name retrieval with better locators"""
+        try:
+            # Try specific car name locators first (most efficient)
+            car_selectors = [
+                "//div[contains(@class, 'car-name')]//h3",
+                "//div[contains(@class, 'car-model')]//h3", 
+                "//div[contains(@class, 'vehicle')]//h3",
+                "h3:visible"  # Fallback
+            ]
+            
+            for selector in car_selectors:
+                try:
+                    elements = self.page.locator(selector)
+                    if elements.count() > 0:
+                        names = []
+                        for i in range(min(elements.count(), 10)):
+                            text = elements.nth(i).inner_text().strip()
+                            if text and len(text) > 2 and len(text) < 50:
+                                names.append(text)
+                        if names:
+                            log.logger.info(f"Found {len(names)} car names using selector: {selector}")
+                            return names
+                except Exception as e:
+                    log.logger.debug(f"Selector {selector} failed: {str(e)}")
+                    continue
+            
+            return []
+        except Exception as e:
+            log.logger.debug(f"Optimized name retrieval failed: {str(e)}")
+            return []
+
+    def _get_optimized_prices(self):
+        """Optimized price retrieval with better locators"""
+        try:
+            # Try specific price locators first (most efficient)
+            price_selectors = [
+                "//span[contains(@class, 'price')]",
+                "//div[contains(@class, 'price')]",
+                "span.price:visible",
+                "div.price:visible"
+            ]
+            
+            for selector in price_selectors:
+                try:
+                    elements = self.page.locator(selector)
+                    if elements.count() > 0:
+                        prices = []
+                        for i in range(min(elements.count(), 10)):
+                            text = elements.nth(i).inner_text().strip()
+                            if text and self._is_likely_price(text):
+                                prices.append(text)
+                        if prices:
+                            log.logger.info(f"Found {len(prices)} prices using selector: {selector}")
+                            return prices
+                except Exception as e:
+                    log.logger.debug(f"Price selector {selector} failed: {str(e)}")
+                    continue
+            
+            # Fallback to currency symbols only if needed
+            return self._get_prices_from_currency()
+        except Exception as e:
+            log.logger.debug(f"Optimized price retrieval failed: {str(e)}")
+            return []
 
     def _get_prices_from_config(self):
         car_prices = self.page.locator(configReader.readConfig("locators", "carPrice_XPATH"))

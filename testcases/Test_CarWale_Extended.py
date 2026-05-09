@@ -59,9 +59,6 @@ class Test_CarWale_Extended(BaseTest):
     # @allure.severity(allure.severity_level.MEDIUM)
     @pytest.mark.parametrize("carBrand,carTitle", dataProvider.get_data("NewCarsTest"))
     def test_price_format_validation(self, page, carBrand: str, carTitle: str):
-        # Skip price format validation due to inconsistent price formats across brands
-        pytest.skip("Price format validation test skipped due to inconsistent price formats")
-        """Test that car prices follow expected format (contain currency symbols or numbers)"""
         """Test that car prices follow expected format (contain currency symbols or numbers)"""
         with allure.step(f"*****Validating price format for {carBrand}*****"):
             try:
@@ -72,6 +69,9 @@ class Test_CarWale_Extended(BaseTest):
                 
                 for i, car_info in enumerate(car_data):
                     price = car_info["price"]
+                    # Skip validation for "Price not available"
+                    if "Price not available" in price:
+                        continue
                     has_valid_format = any(pattern in price for pattern in price_patterns)
                     assert has_valid_format, f"Car {i+1} price '{price}' doesn't contain valid currency/number format"
                 

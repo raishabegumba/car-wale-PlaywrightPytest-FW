@@ -17,7 +17,8 @@ class NewCarsPage(BasePage):
 
     def go_to_toyota(self) -> ToyotaCarsPage:
         try:
-            self.click("toyota_XPATH")
+            # Use more specific locator for Firefox compatibility
+            self.page.locator("text=Toyota Cars").first.click()
             return ToyotaCarsPage(self.page)
         except Exception as e:
             log.logger.warning(f"Primary Toyota navigation failed: {str(e)}")

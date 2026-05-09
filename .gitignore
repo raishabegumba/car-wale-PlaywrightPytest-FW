@@ -148,3 +148,8 @@ Thumbs.db
 # Project specific logs
 logs/*.log
 *.log
+
+# Framework documentation
+*.md
+!README.md
+!CROSS_BROWSER_PARALLEL_GUIDE.md
